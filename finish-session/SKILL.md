@@ -33,12 +33,16 @@ Touch only what this session created; everything else is reported, never "tidied
      false. Not a bug in the work that review caught (the process worked), not a refusal by an
      existing hook (it worked too). Keep only what is likely to
      recur. `grep` memory AND the instruction files (CLAUDE.md, rules) first:
-     - already there: the note has failed. If a check could catch it, propose a hook under
-       "Needs you"; if not, rewrite that note in place so it names this case. Never a 2nd copy.
-     - not there: a check could catch it → propose the hook; else one `feedback` note (what
+     - already there: the note has failed. If a check could catch it, BUILD the check now
+       (test first); if not, rewrite that note in place so it names this case. Never a 2nd copy.
+     - not there: a check could catch it → build it now; else one `feedback` note (what
        happened, **Why:**, **How to apply:**).
-     - an instruction that CAUSED the mistake is wrong: propose its correction under "Needs you".
+     - an instruction that CAUSED the mistake is wrong: correct it at its source now.
      Never a diary.
+   - **Fix, don't hand over.** A defect, gap or fix you found this session that a standing
+     ruling already covers (tooling, tests, docs, a hook, a rule's wording) is fixed and verified
+     BEFORE the report, even when it was found while finishing. It never goes under "Needs you"
+     as "say yes and I'll…".
    Skip anything git history or the code already records.
 6. **Keep the index loadable.** Only the first 200 lines / 25 KB of `MEMORY.md` load; the rest is
    silently ignored. `wc -lc` it; past 160 lines or 20,000 bytes, merge or drop lines. A note earns its place only
@@ -57,8 +61,9 @@ screenshot path, or the served bytes compared. An item without evidence is liste
 3. **Cleanup:** worktrees, servers, agents stopped.
 4. **Records:** which docs and memory notes were updated.
 5. **Not mine, left untouched:** pre-existing edits, peers' commits/worktrees, unknown processes.
-6. **Needs you:** each decision or loose end the user owns (deploy, an unruled question, a
-   broken ruling). Omit the section when empty.
+6. **Needs you:** ONLY what the user alone can decide: a deploy, a delete, an outward-facing
+   action, or a product question no ruling answers. Never a fix you could make (step 5). Omit
+   the section when empty.
 7. **Next session starts with:** the one command that proves the work still runs (a targeted
    test, a page load), so breakage left behind is caught before new work builds on it.
 
