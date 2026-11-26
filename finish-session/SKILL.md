@@ -78,4 +78,5 @@ screenshot path, or the served bytes compared. An item without evidence is liste
 | "Memory updated" without an index line | Write both |
 | Waiting/polling for a straggler agent | Stop it, or report it as still running |
 | "Done" copied from a subagent's summary | Cite your own check, or mark it UNVERIFIED |
-| Writing a lesson a hook could enforce, or one memory already holds | Propose the hook |
+| Writing a lesson a hook could enforce, or one memory already holds | Build the hook now |
+| "Say yes and I'll fix X" in the report | Fix X before the report (step 5) |
